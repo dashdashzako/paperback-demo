@@ -1,5 +1,5 @@
 baseURL = "https://dashdashzako.github.io/paperback-demo/"
-languageCode = "en-us"
+locale = "en-us"
 title = "Paperback Theme Showcase"
 theme = "paperback"
 disableKinds = ["section", "taxonomy", "term", "RSS"]
